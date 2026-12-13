@@ -1,0 +1,6 @@
+[
+  { "name": "1-title.jpg", "query": "?scene=title" },
+  { "name": "2-cast.jpg", "query": "?scene=cast" },
+  { "name": "3-reel-fight.jpg", "query": "?scene=reel" },
+  { "name": "4-log-shop.jpg", "query": "?scene=log" }
+]
